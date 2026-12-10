@@ -1,0 +1,19 @@
+.venv/
+.env
+__pycache__/
+
+# Modèles et sorties d'entraînement
+models/
+outputs/
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.gguf
+
+# Caches générés par Unsloth et Hugging Face
+unsloth_compiled_cache/
+.cache/
+
+# Suivi d'expériences (si tu en utilises un plus tard)
+wandb/
