@@ -17,3 +17,5 @@ unsloth_compiled_cache/
 
 # Suivi d'expériences (si tu en utilises un plus tard)
 wandb/
+
+Data/
