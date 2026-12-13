@@ -1,0 +1,52 @@
+{
+  "accuracy": 0.9159,
+  "macro_f1": 0.9114,
+  "per_class": {
+    "negative": {
+      "precision": 0.9375,
+      "recall": 0.9677,
+      "f1": 0.9524,
+      "support": 31
+    },
+    "neutral": {
+      "precision": 0.9103,
+      "recall": 0.9565,
+      "f1": 0.9329,
+      "support": 138
+    },
+    "positive": {
+      "precision": 0.9184,
+      "recall": 0.7895,
+      "f1": 0.8491,
+      "support": 57
+    }
+  },
+  "confusion_matrix": [
+    [
+      30,
+      1,
+      0
+    ],
+    [
+      2,
+      132,
+      4
+    ],
+    [
+      0,
+      12,
+      45
+    ]
+  ],
+  "labels_order": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "strict": {
+    "accuracy": 0.9159,
+    "macro_f1": 0.9114
+  },
+  "valid_rate_strict": 1.0,
+  "valid_rate_lenient": 1.0
+}

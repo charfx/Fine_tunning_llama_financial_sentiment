@@ -1,0 +1,46 @@
+{
+  "accuracy": 0.6106,
+  "macro_f1": 0.2527,
+  "per_class": {
+    "negative": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 31
+    },
+    "neutral": {
+      "precision": 0.6106,
+      "recall": 1.0,
+      "f1": 0.7582,
+      "support": 138
+    },
+    "positive": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 57
+    }
+  },
+  "confusion_matrix": [
+    [
+      0,
+      31,
+      0
+    ],
+    [
+      0,
+      138,
+      0
+    ],
+    [
+      0,
+      57,
+      0
+    ]
+  ],
+  "labels_order": [
+    "negative",
+    "neutral",
+    "positive"
+  ]
+}
